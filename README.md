@@ -34,9 +34,8 @@ Beyond engineering, I have experience in **project management, leadership, and f
 
 <table width="100%">
 <tr>
-<td width="33%" align="center"><strong>4.98 / 5.00</strong><br/><sub>University GPA</sub></td>
-<td width="33%" align="center"><strong>Top 7 / 800+</strong><br/><sub>Innovatech Hackathon</sub></td>
-<td width="34%" align="center"><strong>4</strong><br/><sub>Featured GitHub Projects</sub></td>
+<td width="50%" align="center"><strong>Top 7 / 800+</strong><br/><sub>Innovatech Hackathon</sub></td>
+<td width="50%" align="center"><strong>4</strong><br/><sub>Featured GitHub Projects</sub></td>
 </tr>
 </table>
 
@@ -174,7 +173,6 @@ Project Architect & Strategist
 
 **🎓 Academic Excellence**
 
-- **GPA: 4.98 / 5.00**
 - King Abdulaziz University Certificate of Excellence.
 - Academic years **2024–2025** and **2025–2026**.
 
