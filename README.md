@@ -1,233 +1,138 @@
-
 <div align="center">
 
-<sub>POWER & MACHINES · EMBEDDED SYSTEMS · AUTOMATION · SOFTWARE</sub>
+<sub>POWER & MACHINES · EMBEDDED SYSTEMS · AUTOMATION</sub>
 
-# Hey, I'm Hamza Abu Askar 👋
+# Hamza Abu Askar
 
-### Electrical Engineering Student | Power & Machines
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Electrical+Engineering+student+%C2%B7+Jeddah;I+build+sensor-driven+hardware+and+the+code+behind+it;C%2B%2B+%C2%B7+MATLAB+%C2%B7+Python" alt="Hamza Abu Askar" />
 
-Building at the intersection of **Electrical Engineering, Electronics & Software**.
+<br/>
 
-I enjoy turning ideas into working prototypes — from sensor-driven embedded systems to practical Python applications.
-
-📍 Jeddah, Saudi Arabia · 🎓 King Abdulaziz University
+<table>
+<tr>
+<td align="center" width="240"><h3>Top 7 / 800+</h3><sub>Innovatech Hackathon</sub></td>
+<td align="center" width="240"><h3>2029</h3><sub>B.Eng. graduation</sub></td>
+</tr>
+</table>
 
 <a href="https://github.com/AbuAsker"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/hamzaabuaskar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://x.com/lf1mi"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="mailto:ham.askar7@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
 ---
 
-## ⚡ About Me
+## Identity
 
-I'm pursuing a **Bachelor of Electrical Engineering (Power & Machines)** at **King Abdulaziz University**, with an expected graduation in **2029**.
+Electrical Engineering student (Power & Machines) at King Abdulaziz University.
+I turn ideas into working prototypes: microcontroller builds with real sensors, 3D-printed hardware, and numerical analysis in MATLAB and Python.
+I also lead the teams that ship them. I managed the project that placed top 7 of 800+ teams from 45+ universities.
 
-My engineering interests include **power systems, electric machines, automation, embedded systems**, and software development. I'm also exploring **VLSI and semiconductor technologies**.
-
-I enjoy working across the engineering process — from identifying problems and designing solutions to building prototypes, testing systems, and coordinating teams.
-
-Beyond engineering, I have experience in **project management, leadership, and filmmaking**.
+## Focus
 
 <table width="100%">
 <tr>
-<td width="50%" align="center"><strong>Top 7 / 800+</strong><br/><sub>Innovatech Hackathon</sub></td>
-<td width="50%" align="center"><strong>4</strong><br/><sub>Featured GitHub Projects</sub></td>
+<td width="33%" valign="top"><h3>01</h3><b>Embedded & automation</b><br/><sub>Arduino, ESP32, sensors, control logic</sub></td>
+<td width="33%" valign="top"><h3>02</h3><b>Power & machines</b><br/><sub>Core degree track, with VLSI and semiconductors on the side</sub></td>
+<td width="33%" valign="top"><h3>03</h3><b>Scientific computing</b><br/><sub>MATLAB and Python for analysis and tooling</sub></td>
 </tr>
 </table>
 
 ---
 
-## 🔧 Featured Engineering Projects
+## Selected Work
 
-> Practical projects, documented code, and hands-on engineering experience.
+Ordered by strength within each category.
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+### Embedded Systems & Robotics
 
-### 🪑 [MoveMind · Smart Chair](https://github.com/MoveMind-Team/movemind-smart-chair)
+| Project | What it is | Stack |
+|---|---|---|
+| [**MazeBot**](https://github.com/AbuAsker/magnum-mazebot) | Autonomous maze-solving robot built for the CREPS competition at KAU. Left-hand rule with proportional wall-centering, non-blocking firmware, full SolidWorks body designed and 3D-printed. | C++ · Arduino Uno · SolidWorks |
+| [**MoveMind Smart Chair**](https://github.com/MoveMind-Team/movemind-smart-chair) | Smart chair that tracks sitting time and back posture with FSR sensors and prompts you to stand or correct posture. I led the team and planned the project. | C++ · Arduino Nano |
+| [**ESP32 Learning Lab**](https://github.com/AbuAsker/esp32-learning) | Six documented Wokwi exercises, from GPIO and PWM to ADC dimming, each with what I learned and what broke. Roadmap: I2C/SPI, WiFi + MQTT, FreeRTOS. | C++ · ESP32 |
 
-A sensor-driven smart chair prototype that monitors sitting duration and posture, providing reminders to stand or correct posture.
+### Scientific Computing (MATLAB)
 
-**My Role:** Team Leader & Project Planner
+| Project | What it is | Stack |
+|---|---|---|
+| [**Stellar Motion Analysis**](https://github.com/AbuAsker/stellar-motion-analysis-matlab) | Estimates a star's radial velocity from the Doppler shift of the H-alpha line, then compares seven stars and flags the ones moving away. | MATLAB |
+| [**EE201 MATLAB Labs**](https://github.com/AbuAsker/matlab-ee201-labs) | Coursework labs: linear systems, user-defined functions, plotting, menus, Newton's method. | MATLAB |
 
-Coordinated project development, team responsibilities, and the interactive reminder system.
+### Python Applications
 
-`Arduino Nano` `C++` `FSR Sensors`
+| Project | What it is | Stack |
+|---|---|---|
+| [**Scientific Calculator**](https://github.com/KAU-EE202-Projects/Scientific-Calculator) | Object-oriented desktop app with scientific calculation, equation solving and function plotting. EE202 group project. | Python · PyQt · Matplotlib |
+| [**Credit Card Validator**](https://github.com/KAU-EE202-Projects/credit-card-validator) | Luhn-algorithm validator. EE202 group assignment. | Python |
+| [**Python University Assignments**](https://github.com/AbuAsker/python-university-assignments) | Core exercises: loops, functions, GCD, first 50 primes. | Python |
 
-[Explore Repository →](https://github.com/MoveMind-Team/movemind-smart-chair)
+### Web
 
-</td>
-<td width="50%" valign="top">
-
-### 🧮 [Scientific Calculator](https://github.com/KAU-EE202-Projects/Scientific-Calculator)
-
-An object-oriented desktop application featuring scientific calculations, equation solving, and mathematical function plotting.
-
-Developed as an EE202 engineering programming project.
-
-`Python` `PyQt` `Matplotlib` `OOP`
-
-[Explore Repository →](https://github.com/KAU-EE202-Projects/Scientific-Calculator)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🔌 [ESP32 Learning Lab](https://github.com/AbuAsker/esp32-learning)
-
-A growing collection of hands-on microcontroller exercises and Wokwi simulations.
-
-Documenting programming concepts, circuit experiments, and troubleshooting.
-
-`ESP32` `C++` `Wokwi`
-
-[Explore Repository →](https://github.com/AbuAsker/esp32-learning)
-
-</td>
-<td width="50%" valign="top">
-
-### 💳 [Credit Card Validator](https://github.com/KAU-EE202-Projects/credit-card-validator)
-
-A Python application that validates credit card numbers using the Luhn algorithm.
-
-Focused on algorithmic thinking, input validation, and problem-solving.
-
-`Python` `Algorithms`
-
-[Explore Repository →](https://github.com/KAU-EE202-Projects/credit-card-validator)
-
-</td>
-</tr>
-</table>
+| Project | What it is | Stack |
+|---|---|---|
+| [**abuasker.github.io**](https://github.com/AbuAsker/abuasker.github.io) | Personal links page with a three-phase AC waveform banner animated in JavaScript. | HTML · CSS · JS |
 
 ---
 
-## 🛠️ Technical Toolkit
+## Tools
 
-### Programming & Analysis
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/MATLAB-E16708?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-</p>
-
-### Hardware & Engineering Design
-
-<p>
+<table width="100%">
+<tr>
+<td width="25%" valign="top"><sub>LANGUAGES</sub><br/><br/>
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/MATLAB-E16708?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+</td>
+<td width="25%" valign="top"><sub>HARDWARE</sub><br/><br/>
 <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"/>
-<img src="https://img.shields.io/badge/Fusion_360-FF8A00?style=flat-square&logo=autodesk&logoColor=white" alt="Fusion 360"/>
+</td>
+<td width="25%" valign="top"><sub>CAD</sub><br/><br/>
 <img src="https://img.shields.io/badge/SolidWorks-CC0000?style=flat-square" alt="SolidWorks"/>
+<img src="https://img.shields.io/badge/Fusion_360-FF8A00?style=flat-square&logo=autodesk&logoColor=white" alt="Fusion 360"/>
 <img src="https://img.shields.io/badge/AutoCAD_Electrical-CB333B?style=flat-square&logo=autodesk&logoColor=white" alt="AutoCAD Electrical"/>
-</p>
-
-### Development & Productivity
-
-<p>
+</td>
+<td width="25%" valign="top"><sub>WORKFLOW</sub><br/><br/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square" alt="VS Code"/>
-<img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion"/>
-</p>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+</td>
+</tr>
+</table>
+
+## Recognition
+
+- **Top 7 of 800+ teams**, Innovatech Industrial Sector Hackathon, 2025. Project Manager and Idea Lead, Team TechFlow.
+- **Top 50 of 2,500+ applicants**, Filmathon, Saudi Film Commission, 2025.
+- **Certificate of Excellence**, King Abdulaziz University, 2024-2026.
+
+## Beyond the Lab
+
+Project Manager, Operations at the Manufacturing Community. Supervisor in the Planning Department for RoboTactic 2027. Active in KAU's ECE, Engineering Innovation and Entrepreneurship clubs.
+Filmmaker on the side: directed and edited short films screened at the KAU Student Film Festival.
 
 ---
 
-## 🧭 Leadership & Engineering Experience
-
-| Organization | Role |
-| :--- | :--- |
-| **Manufacturing Community** | Project Manager, Operations |
-| **RoboTactic 2027** | Planning Department Supervisor |
-| **Electrical & Computer Engineering Club** | Public Relations & Events Member |
-| **KAU Entrepreneurship Club** | Business Development Member |
-| **Engineering Innovation Club** | Former Media & Marketing Leader |
-
-My involvement focuses on **engineering projects, team coordination, event planning, technical activities, and organizational development**.
-
----
-
-## 🏆 Achievements & Competitions
-
-**🏅 Innovatech Industrial Sector Hackathon**
-
-Project Manager & Idea Lead — Team TechFlow
-
-- Selected among the **Top 7 of 800+ teams**.
-- Participating teams represented **45+ universities**.
-- Led project coordination, planning, and solution development.
-
-**🎬 Filmathon — Saudi Film Commission**
-
-Project Architect & Strategist
-
-- Part of a team selected among the **Top 50 from 2,500+ applicants**.
-- Participated in an intensive filmmaking and creative problem-solving competition.
-
-**🎓 Academic Excellence**
-
-- King Abdulaziz University Certificate of Excellence.
-- Academic years **2024–2025** and **2025–2026**.
-
----
-
-## 🎬 Beyond Engineering · Filmmaking
-
-Engineering is my academic path, but storytelling and creative production are also part of what I do.
-
-**Assistant Director — Al Ittihad FC**
-
-- Saudi Founding Day commercial production (2026).
-
-**Creative Director — Redline Production**
-
-- Directed and edited *Hostage* and *Apartment 21*.
-- Both short films were screened at the KAU Student Film Festival.
-- Worked on narrative filmmaking, commercial content, and creative direction.
-
-**Video Editing & Post-production**
-
-- Experience across **20+ media projects**.
-- Editing, digital imaging workflows, and color grading.
-- Tools include **Adobe Premiere Pro, After Effects, and DaVinci Resolve**.
-
----
-
-## 📊 GitHub Activity
+## Momentum
 
 <div align="center">
 
-<picture>
-<source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=AbuAsker&theme=github-dark&mode=light"/>
-<img src="https://www.gitskins.com/api/section/stats?username=AbuAsker&theme=github-dark&mode=dark" width="100%" alt="GitHub Statistics"/>
-</picture>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AbuAsker&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbuAsker&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
-<br/>
-
-<picture>
-<source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=AbuAsker&theme=github-dark&mode=light"/>
-<img src="https://www.gitskins.com/api/section/heatmap?username=AbuAsker&theme=github-dark&mode=dark" width="100%" alt="GitHub Contribution Activity"/>
-</picture>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AbuAsker&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity" />
 
 </div>
 
 ---
 
-## 🤝 Let's Build Something Useful
-
-I'm interested in engineering projects, internships, and collaborations involving **power systems, automation, embedded systems, and software development**.
-
 <div align="center">
 
-[**LinkedIn**](https://www.linkedin.com/in/hamzaabuaskar) · [**GitHub**](https://github.com/AbuAsker) · [**X**](https://x.com/lf1mi) · [**Email**](mailto:ham.askar7@gmail.com)
+### Open to build
 
-<sub>Engineering curiosity · Practical projects · Learning by building</sub>
+Looking for opportunities in power systems, automation and embedded engineering, and for people to build useful hardware with.
+
+<a href="https://github.com/AbuAsker">GitHub</a> · <a href="https://www.linkedin.com/in/hamzaabuaskar">LinkedIn</a> · <a href="https://x.com/lf1mi">X</a>
 
 </div>
