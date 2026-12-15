@@ -1,23 +1,13 @@
 <div align="center">
 
-<sub>POWER & MACHINES · EMBEDDED SYSTEMS · AUTOMATION</sub>
+<img src="./hero.svg" alt="Hamza Abu Askar. Electrical Engineering student. C++, MATLAB, Python. Jeddah." width="100%"/>
 
-# Hamza Abu Askar
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Electrical+Engineering+student+%C2%B7+Jeddah;I+build+sensor-driven+hardware+and+the+code+behind+it;C%2B%2B+%C2%B7+MATLAB+%C2%B7+Python" alt="Hamza Abu Askar" />
-
-<br/>
-
-<table>
-<tr>
-<td align="center" width="240"><h3>Top 7 / 800+</h3><sub>Innovatech Hackathon</sub></td>
-<td align="center" width="240"><h3>2029</h3><sub>B.Eng. graduation</sub></td>
-</tr>
-</table>
+**Electrical Engineering (Power & Machines) student** · King Abdulaziz University · Jeddah
 
 <a href="https://github.com/AbuAsker"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/hamzaabuaskar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://x.com/lf1mi"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="mailto:ham.askar7@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
@@ -133,6 +123,6 @@ Filmmaker on the side: directed and edited short films screened at the KAU Stude
 
 Looking for opportunities in power systems, automation and embedded engineering, and for people to build useful hardware with.
 
-<a href="https://github.com/AbuAsker">GitHub</a> · <a href="https://www.linkedin.com/in/hamzaabuaskar">LinkedIn</a> · <a href="https://x.com/lf1mi">X</a>
+<a href="https://github.com/AbuAsker">GitHub</a> · <a href="https://www.linkedin.com/in/hamzaabuaskar">LinkedIn</a> · <a href="https://x.com/lf1mi">X</a> · <a href="mailto:ham.askar7@gmail.com">ham.askar7@gmail.com</a>
 
 </div>
