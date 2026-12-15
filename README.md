@@ -2,7 +2,7 @@
 
 <img src="./hero.svg" alt="Hamza Abu Askar. Electrical Engineering student. C++, MATLAB, Python. Jeddah." width="100%"/>
 
-**Electrical Engineering (Power & Machines) student** · King Abdulaziz University · Jeddah
+<img src="./typing.svg" alt="Electrical Engineering student. I build sensor-driven hardware and the code behind it. C++, MATLAB, Python." width="820"/>
 
 <a href="https://github.com/AbuAsker"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/hamzaabuaskar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
