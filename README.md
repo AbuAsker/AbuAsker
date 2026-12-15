@@ -111,7 +111,6 @@ Filmmaker on the side: directed and edited short films screened at the KAU Stude
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=AbuAsker&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbuAsker&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AbuAsker&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity" />
 
 </div>
 
