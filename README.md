@@ -40,7 +40,7 @@ Ordered by strength within each category.
 | Project | What it is | Stack |
 |---|---|---|
 | [**ChemHatch**](https://github.com/AbuAsker/ChemHatch) | ESP32 controller that takes over a laboratory incubator's heating. Reads a K-type thermocouple, switches the heater through a relay, and serves a bilingual (Arabic / English) Wi-Fi dashboard with manual and auto modes. Cuts the relay on sensor failure and enforces a firmware temperature ceiling. | C++ · ESP32 · MAX6675 |
-| [**MazeBot**](https://github.com/AbuAsker/magnum-mazebot) | Autonomous maze-solving robot built for the CREPS competition at KAU. I led the team and worked on the control logic (left-hand rule, proportional wall-centering, non-blocking firmware) and the mechanics (SolidWorks body, 3D-printed). | C++ · Arduino Uno · SolidWorks |
+| [**MazeBot**](https://github.com/AbuAsker/magnum-mazebot) | Autonomous maze-solving robot built for the CREPS competition at KAU. I led the team and worked on the control logic (left-hand rule, proportional wall-centering, non-blocking firmware), the mechanics (SolidWorks body, 3D-printed), and soldering the components. | C++ · Arduino Uno · SolidWorks |
 | [**MoveMind Smart Chair**](https://github.com/MoveMind-Team/movemind-smart-chair) | Smart chair that tracks sitting time and back posture with FSR sensors and prompts you to stand or correct posture. I led the team and planned the project. | C++ · Arduino Nano |
 | [**ESP32 Learning Lab**](https://github.com/AbuAsker/esp32-learning) | Six documented Wokwi exercises, from GPIO and PWM to ADC dimming, each with what I learned and what broke. Roadmap: I2C/SPI, WiFi + MQTT, FreeRTOS. | C++ · ESP32 |
 
