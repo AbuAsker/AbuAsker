@@ -1,0 +1,32 @@
+name: Update hero numbers
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [hero.svg, .github/**]
+
+permissions:
+  contents: write
+
+concurrency: hero
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash .github/update-hero.sh "$GITHUB_REPOSITORY_OWNER"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      # A separate one-commit branch keeps main's history and contributors clean.
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan output
+          git rm -rfq --cached .
+          git add hero.svg
+          git commit -qm "Update hero numbers"
+          git push -f origin output

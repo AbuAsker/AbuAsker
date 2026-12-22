@@ -3568,15 +3568,15 @@
 <g class="mono">
 <text x="60" y="452" class="lab">REPOSITORIES</text>
 <circle cx="250" cy="448" r="3" fill="#f0456a"/>
-<text x="60" y="494" class="num">8</text>
+<text id="repos" x="60" y="494" class="num">8</text>
 <text x="290" y="452" class="lab">STARS</text>
 <circle cx="480" cy="448" r="3" fill="#f0456a"/>
-<text x="290" y="494" class="num">8</text>
+<text id="stars" x="290" y="494" class="num">8</text>
 <text x="520" y="452" class="lab">CONTRIBUTIONS</text>
 <circle cx="710" cy="448" r="3" fill="#f0456a"/>
-<text x="520" y="494" class="num">325</text>
+<text id="contributions" x="520" y="494" class="num">335</text>
 <text x="750" y="452" class="lab">FOLLOWERS</text>
 <circle cx="940" cy="448" r="3" fill="#f0456a"/>
-<text x="750" y="494" class="num">3</text>
+<text id="followers" x="750" y="494" class="num">5</text>
 </g>
 </svg>

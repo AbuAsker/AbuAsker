@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./hero.svg?v=2" alt="Hamza Abu Askar. Electrical Engineering student. C++, MATLAB, Python. Jeddah." width="100%"/>
+<img src="https://raw.githubusercontent.com/AbuAsker/AbuAsker/output/hero.svg" alt="Hamza Abu Askar. Electrical Engineering student. C++, MATLAB, Python. Jeddah." width="100%"/>
 
 <img src="./typing.svg" alt="Electrical Engineering student. I build sensor-driven hardware and the code behind it. C++, MATLAB, Python." width="820"/>
 
